@@ -1,0 +1,15 @@
+{
+  "name": "timew-export",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "export": "bun run timew-export.ts",
+    "build": "bun build timew-export.ts --compile --minify --outfile=timew-export",
+    "typecheck": "bunx tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.3.9",
+    "typescript": "^5.7.0"
+  }
+}
